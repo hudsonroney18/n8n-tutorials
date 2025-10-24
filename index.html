@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>n8n AI Agents Learning Hub</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+      <div class="container">
+        <a class="navbar-brand" href="#">n8n AI Agents Learning Hub</a>
+      </div>
+    </nav>
+
+    <div class="container mt-4">
+      <ul class="nav nav-tabs" id="myTab" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link active"
+            id="intro-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#intro"
+            type="button"
+            role="tab"
+          >
+            Introduction
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="workflow-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#workflow"
+            type="button"
+            role="tab"
+          >
+            Agent Building
+          </button>
+        </li>
+                <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="integration-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#integration"
+            type="button"
+            role="tab"
+          >
+            RAG Agents
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="batch-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#batch"
+            type="button"
+            role="tab"
+          >
+            Batch Processing
+          </button>
+        </li>
+
+
+        <!-- <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="advanced-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#advanced"
+            type="button"
+            role="tab"
+          >
+            Advanced Topics
+          </button>
+        </li> -->
+
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            id="templates-tab"
+            data-bs-toggle="tab"
+            data-bs-target="#templates"
+            type="button"
+            role="tab"
+          >
+            Templates Overview
+          </button>
+        </li>
+      </ul>
+
+      <div class="tab-content mt-3" id="myTabContent">
+        <!-- Introduction Tab -->
+        <div class="tab-pane fade show active" id="intro" role="tabpanel">
+          <h2>Getting Started with n8n AI Agents</h2>
+          <div class="mb-4">
+            <h4>What are AI Agents?</h4>
+            <p>
+              AI agents are software programs that use artificial intelligence
+              to perform tasks, make decisions, or automate processes. In n8n,
+              AI agents can be used to enhance workflows with intelligent
+              automation, such as data analysis, content generation, or smart
+              integrations.
+            </p>
+            <h4>What is n8n?</h4>
+            <p>
+              n8n is an open-source workflow automation tool that lets you
+              connect different apps and services to automate tasks without
+              writing code. It provides a visual interface to build workflows,
+              integrate APIs, and manage data flows easily.
+            </p>
+          </div>
+          <div class="row mt-4">
+            <div class="col-md-6">
+              <div class="video-container">
+                <!-- Replace with actual YouTube embed code -->
+                <div class="placeholder-video">
+                  <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/4cQWJViybAQ?si=SBrPwOmbsElTnTY2"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+              <h4 class="mt-3">n8n Introduction</h4>
+              <p>Simple simple start to using n8n.</p>
+            </div>
+            <div class="col-md-6">
+              <div class="video-container">
+                <!-- Replace with actual YouTube embed code -->
+                <div class="placeholder-video">
+                  <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/FwOTs4UxQS4?si=r6XRh-DRxrVTsQDM"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+              <h4 class="mt-3">What Can AI Agents Do</h4>
+              <p>
+                Learn the high level overview of how AI agents can automate your
+                workflows.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Batch Processing Tab -->
+        <div class="tab-pane fade" id="batch" role="tabpanel">
+          <h2>Batch Processing with n8n AI Agents</h2>
+          <div class="mb-4">
+            <p>
+              Batch processing allows you to handle multiple items or tasks at
+              once, making your workflows more efficient. In n8n, batch
+              processing is useful for automating repetitive tasks, processing
+              data in groups, and scaling up automation.
+            </p>
+          </div>
+          <div class="row mt-4">
+            <div class="col-md-6">
+              <div class="video-container">
+                <!-- Replace with actual YouTube embed code -->
+                <div class="placeholder-video">
+                  <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/PuBHgTXA0WY?si=uAdaSQO8u1NJ45Lm"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+              <h4 class="mt-3">Basic Batch Processing</h4>
+              <p>
+                Learn how to process multiple items efficiently using n8n AI
+                agents.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Workflow Automation Tab -->
+        <div class="tab-pane fade" id="workflow" role="tabpanel">
+          <h2>AI Agents</h2>
+          <div class="mb-4">
+            <p>
+              AI agents in n8n act as intelligent workflow components that can
+              think, decide, and respond dynamically. They combine automation
+              with large language models to analyze data, make decisions, and
+              take context-aware actions across connected apps and services —
+              transforming static workflows into adaptive, self-improving
+              systems.
+            </p>
+          </div>
+          <div class="row mt-4">
+            <div class="col-md-6">
+              <div class="video-container">
+                <!-- Replace with actual YouTube embed code -->
+                <div class="placeholder-video">
+                  <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/yzvLfHb0nqE?si=TdJd4URsAf4HicL7"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+              <h4 class="mt-3">Agent Tutorial Part 1</h4>
+              <p></p>
+            </div>
+            <div class="col-md-6">
+              <div class="video-container">
+                <!-- Replace with actual YouTube embed code -->
+                <div class="placeholder-video">
+                  <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/lkudvrC3AOU?si=qKE017Zz2yBhENNB"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+              <h4 class="mt-3">Agent Tutorial Part 2</h4>
+              <p></p>
+            </div>
+            <div class="col-md-6">
+              <div class="video-container">
+                <!-- Replace with actual YouTube embed code -->
+                <div class="placeholder-video">
+                  <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/77Z07QnLlB8?si=sz5Tl9ZLOR_X6WQH"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+              <h4 class="mt-3">Agent Tutorial Part 3</h4>
+              <p></p>
+            </div>
+                        <div class="col-md-6">
+              <div class="video-container">
+                <!-- Replace with actual YouTube embed code -->
+                <div class="placeholder-video">
+                  <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/lSwMtsm6oDU?si=dmIw3hT_Trk1xcQt"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+              <h4 class="mt-3">Agent Crash Course</h4>
+              <p>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- RAG Workflow Tab -->
+        <div class="tab-pane fade" id="integration" role="tabpanel">
+          <h2>Retrieval-Augmented Generation (RAG) Workflows</h2>
+          <div class="mb-4">
+            <p>
+              Retrieval-Augmented Generation (RAG) combines a
+              <strong>retriever</strong> that fetches relevant context from your
+              knowledge base with a <strong>generator</strong> (an LLM) that
+              produces grounded responses. In n8n, you can orchestrate the full
+              pipeline: ingest documents, create embeddings, store them in a
+              vector database, retrieve context at query time, and generate
+              secure, auditable outputs.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="p-3 border rounded h-100 bg-light">
+                <h4 class="mb-2">Key Building Blocks</h4>
+                <ul class="mb-0">
+                  <li>
+                    <strong>Ingestion:</strong> Pull documents from HTTP, Google
+                    Drive, Notion, or Webhooks.
+                  </li>
+                  <li>
+                    <strong>Chunk & Embed:</strong> Split text into chunks and
+                    generate vector embeddings using OpenAI, Anthropic, or local
+                    models.
+                  </li>
+                  <li>
+                    <strong>Vector Store:</strong> Use Pinecone, Qdrant,
+                    Weaviate, Supabase (pgvector), or Elasticsearch to store
+                    embeddings.
+                  </li>
+                  <li>
+                    <strong>Retrieve:</strong> Query your vector DB with
+                    similarity search to get the top-k relevant chunks.
+                  </li>
+                  <li>
+                    <strong>Generate:</strong> Feed retrieved context into a
+                    prompt for your LLM to create a grounded response.
+                  </li>
+                  <li>
+                    <strong>Guardrails:</strong> Apply safety filters, redact
+                    PII, and add fallback logic for reliability.
+                  </li>
+                  <li>
+                    <strong>Observability:</strong> Log responses, latency, and
+                    confidence scores for continuous improvement.
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="p-3 border rounded h-100">
+                <h4 class="mb-2">Typical n8n RAG Flow</h4>
+                <ol class="mb-0">
+                  <li>
+                    Trigger (Webhook, Cron) → Fetch or receive new documents.
+                  </li>
+                  <li>Preprocess and chunk text (Function node).</li>
+                  <li>Create embeddings → Upsert to vector DB.</li>
+                  <li>On query: Retrieve top-k results based on similarity.</li>
+                  <li>Compose a prompt with citations → Call LLM.</li>
+                  <li>
+                    Return formatted response (Email, Slack, or API endpoint).
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+          <div class="row mt-4">
+            <div class="col-md-6">
+              <div class="video-container">
+                <div class="placeholder-video">
+                  <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/VBw5PEV-zKw?si=rEzhwK6rBg3ZImx2"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+              <h4 class="mt-3">RAG Agent Prep</h4>
+              <p>
+                Learn how RAG retrieves relevant context and enhances generation
+                accuracy using n8n workflows.
+              </p>
+            </div>
+
+            <div class="col-md-6">
+              <div class="video-container">
+                <div class="placeholder-video">
+                  <iframe
+                    width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/FlGBvZ-6R-Q?si=BNZrshq910CmO-VX"
+                    title="YouTube video player"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+              <h4 class="mt-3">Full RAG Agent</h4>
+              <p>
+Walkthrough building a complete RAG agent in n8n, integrating retrieval and generation for dynamic responses.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Advanced Topics Tab -->
+        <div class="tab-pane fade" id="advanced" role="tabpanel">
+          <h2>Advanced Topics</h2>
+          <div class="mb-4">
+            <p>
+              This section covers advanced features and best practices for using
+              n8n AI agents. Explore optimization techniques, enterprise
+              integration, and ways to make your automations more robust and
+              scalable.
+            </p>
+          </div>
+          <div class="row mt-4">
+            <div class="col-md-6">
+              <div class="video-container">
+                <!-- Replace with actual YouTube embed code -->
+                <div class="placeholder-video">
+                  <p>AI Agent Optimization</p>
+                  <small>Replace with YouTube embed code</small>
+                </div>
+              </div>
+              <h4 class="mt-3">Optimization Techniques</h4>
+              <p>
+                Learn how to optimize your AI agents for better performance.
+              </p>
+            </div>
+            <div class="col-md-6">
+              <div class="video-container">
+                <!-- Replace with actual YouTube embed code -->
+                <div class="placeholder-video">
+                  <p>Enterprise Integration</p>
+                  <small>Replace with YouTube embed code</small>
+                </div>
+              </div>
+              <h4 class="mt-3">Enterprise Solutions</h4>
+              <p>Implement n8n AI agents in enterprise environments.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Templates Overview Tab -->
+        <div class="tab-pane fade" id="templates" role="tabpanel">
+          <h2>n8n Templates Overview</h2>
+          <div class="mb-4">
+            <p>
+              The Templates Overview tab introduces you to n8n's library of
+              pre-built workflows. Templates help you get started quickly by
+              providing ready-made solutions for common automation scenarios.
+            </p>
+          </div>
+          <div class="row mt-4">
+            <div class="col-md-12">
+              <div class="video-container">
+                <!-- Replace with actual YouTube embed code or overview image if desired -->
+                <div class="placeholder-video">
+                  <img
+                    src="Screenshot 2025-10-23 at 4.28.32 PM.png"
+                    class="img-fluid rounded shadow"
+                  />
+                </div>
+              </div>
+              <h4 class="mt-3">What are Templates?</h4>
+              <p>
+                n8n provides a wide variety of workflow templates to help you
+                get started quickly. Templates are pre-built workflows for
+                common automation scenarios, such as integrating with popular
+                apps, batch processing, notifications, and more. Browse the n8n
+                template library to find examples you can import and customize
+                for your own use cases.
+              </p>
+              <ul>
+                <li>Batch Email Sending</li>
+                <li>Data Sync between Apps</li>
+                <li>Social Media Automation</li>
+                <li>File Management Workflows</li>
+                <li>API Data Collection</li>
+                <li>And many more...</li>
+              </ul>
+              <p>
+                Visit the
+                <a href="https://n8n.io/workflows" target="_blank"
+                  >n8n Templates Library</a
+                >
+                for the full list and import instructions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap and custom JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
